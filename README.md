@@ -34,4 +34,4 @@ http://localhost:8080/TP6REST/rest/services
 Academic project - ISET Charguia.
 
 ## REST API Examples
-![Illustrative REST API examples](screenshots/rest-api.png)
+![REST API Examples](rest-api%20%282%29.png)
