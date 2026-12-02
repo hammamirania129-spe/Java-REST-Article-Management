@@ -32,3 +32,6 @@ Academic client-server project for article management using RESTful web services
 http://localhost:8080/TP6REST/rest/services
 
 Academic project - ISET Charguia.
+
+## REST API Examples
+![Illustrative REST API examples](screenshots/rest-api.png)
