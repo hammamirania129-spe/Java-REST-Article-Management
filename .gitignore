@@ -1,0 +1,9 @@
+bin/
+build/
+target/
+.metadata/
+*.class
+*.log
+*.jar
+.env
+*.war
